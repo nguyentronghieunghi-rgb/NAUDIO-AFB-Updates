@@ -1,11 +1,11 @@
 {
   "product": "NAUDIO_SMART_MIXING",
   "channel": "stable",
-  "version": "1.0.205",
-  "build": "QA205",
+  "version": "1.0.207",
+  "build": "QA207",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.205/NAUDIO_SMART_MIXING_v1.0.205.zip",
-  "sha256": "02CE6D0B9C7B425AD863344552573D4D06EBC096CA1214ABC5216ACA6D8C7677",
-  "size": 227552450,
-  "release_notes": "FX RETURN trên XR18 / X18 / MR18: khi mixer rớt rồi quay lại với IP khác, Guard đi theo đúng mixer và trả FX RETURN về FX nội bộ; nếu lần trước bị kẹt ở USB, bấm FX RETURN là app tự trả về rồi bật lại (không còn báo \"already on USB\"). Insert và X-OVER cũng đi theo mixer khi IP đổi."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.207/NAUDIO_SMART_MIXING_v1.0.207.zip",
+  "sha256": "8F861DC79A7EFDC655FA5CE494597A214F18216294D3672C11B18A4714E2CD00",
+  "size": 227559441,
+  "release_notes": "Cửa sổ tài khoản nói rõ lý do khi không được dùng thử 7 ngày (ví dụ máy đã dùng thử với email khác). Live Host trên XR / MR: ô chọn kênh chỉ còn CH01-16 (trước đây chọn CH17 trở lên làm app văng). Trang Auto Fader không còn mất chữ khi AFB dùng giao diện sáng. Auto FX trên XR / MR nhận nhạc đi qua BUS NHẠC."
 }
