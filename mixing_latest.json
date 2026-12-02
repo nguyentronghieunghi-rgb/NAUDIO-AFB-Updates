@@ -1,11 +1,11 @@
 {
   "product": "NAUDIO_SMART_MIXING",
   "channel": "stable",
-  "version": "1.0.207",
-  "build": "QA207",
+  "version": "1.0.209",
+  "build": "QA209",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.207/NAUDIO_SMART_MIXING_v1.0.207.zip",
-  "sha256": "8F861DC79A7EFDC655FA5CE494597A214F18216294D3672C11B18A4714E2CD00",
-  "size": 227559441,
-  "release_notes": "Cửa sổ tài khoản nói rõ lý do khi không được dùng thử 7 ngày (ví dụ máy đã dùng thử với email khác). Live Host trên XR / MR: ô chọn kênh chỉ còn CH01-16 (trước đây chọn CH17 trở lên làm app văng). Trang Auto Fader không còn mất chữ khi AFB dùng giao diện sáng. Auto FX trên XR / MR nhận nhạc đi qua BUS NHẠC."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.209/NAUDIO_SMART_MIXING_v1.0.209.zip",
+  "sha256": "46BA59762DEBBCE7D5A0F886C4535A85B613014981A57FE0776F51F12147E7FB",
+  "size": 227588750,
+  "release_notes": "RTA trên trang EQ (mọi mixer): sóng mượt hơn, thêm ô Bar = RTA 100 band dạng cột như X32-Edit / X-AIR Edit, và ô Auto (bật sẵn) tự nâng hình để giọng nói trên XR / MR không còn nằm sát đáy. Chỉ đổi cách hiển thị, không ghi gì xuống mixer. File AFB cũng được thay (cách dùng không đổi)."
 }
