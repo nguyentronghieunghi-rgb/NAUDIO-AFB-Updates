@@ -1,11 +1,11 @@
 {
   "product": "NAUDIO_SMART_MIXING",
   "channel": "stable",
-  "version": "1.0.209",
-  "build": "QA209",
+  "version": "1.0.210",
+  "build": "QA210",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.209/NAUDIO_SMART_MIXING_v1.0.209.zip",
-  "sha256": "46BA59762DEBBCE7D5A0F886C4535A85B613014981A57FE0776F51F12147E7FB",
-  "size": 227588750,
-  "release_notes": "RTA trên trang EQ (mọi mixer): sóng mượt hơn, thêm ô Bar = RTA 100 band dạng cột như X32-Edit / X-AIR Edit, và ô Auto (bật sẵn) tự nâng hình để giọng nói trên XR / MR không còn nằm sát đáy. Chỉ đổi cách hiển thị, không ghi gì xuống mixer. File AFB cũng được thay (cách dùng không đổi)."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.210/NAUDIO_SMART_MIXING_v1.0.210.zip",
+  "sha256": "A2F17ABAEAC7F458C8B9F65025ABF327D5B977AEADE5ECC19EE095D480F0F16A",
+  "size": 228021618,
+  "release_notes": "Ô TÀI KHOẢN hiện gói đã mua (CÒN … NGÀY / ACTIVE VĨNH VIỄN, hiện sau lần đăng nhập đầu tiên với bản này). Cửa sổ tài khoản và thông báo của app theo ngôn ngữ đang chọn (13 thứ tiếng). Đăng xuất vẫn nhớ email và mật khẩu; đăng nhập lại khi không có Internet sẽ báo rõ. File AFB cũng được thay."
 }
