@@ -1,11 +1,11 @@
 {
   "product": "NAUDIO_SMART_MIXING",
   "channel": "stable",
-  "version": "1.0.210",
-  "build": "QA210",
+  "version": "1.0.212",
+  "build": "QA212",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.210/NAUDIO_SMART_MIXING_v1.0.210.zip",
-  "sha256": "A2F17ABAEAC7F458C8B9F65025ABF327D5B977AEADE5ECC19EE095D480F0F16A",
-  "size": 228021618,
-  "release_notes": "Ô TÀI KHOẢN hiện gói đã mua (CÒN … NGÀY / ACTIVE VĨNH VIỄN, hiện sau lần đăng nhập đầu tiên với bản này). Cửa sổ tài khoản và thông báo của app theo ngôn ngữ đang chọn (13 thứ tiếng). Đăng xuất vẫn nhớ email và mật khẩu; đăng nhập lại khi không có Internet sẽ báo rõ. File AFB cũng được thay."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.212/NAUDIO_SMART_MIXING_v1.0.212.zip",
+  "sha256": "A35DD6D14F0EB195EC16F46CEC01A529646D6CBBD66EE6CA7DDA3C7063B9B342",
+  "size": 242564827,
+  "release_notes": "Plug-in chống hú AI NAUDIO HowlGuard 1.2.0 đi kèm app: tự cài khi mở app, dùng trong Live Host; dùng thử 7 ngày tính từ lần đầu gắn plug-in vào rack (license riêng, cùng email tài khoản NAUDIO). Nút TRỢ GIÚP / phím F1: hỏi bằng câu thường, app đọc mixer và chỉ ra chỗ sai. File AFB cũng được thay."
 }
