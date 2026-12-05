@@ -1,11 +1,11 @@
 {
   "product": "NAUDIO_SMART_MIXING",
   "channel": "stable",
-  "version": "1.0.212",
-  "build": "QA212",
+  "version": "1.0.213",
+  "build": "QA213",
   "update_available": true,
-  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.212/NAUDIO_SMART_MIXING_v1.0.212.zip",
-  "sha256": "A35DD6D14F0EB195EC16F46CEC01A529646D6CBBD66EE6CA7DDA3C7063B9B342",
-  "size": 242564827,
-  "release_notes": "Plug-in chống hú AI NAUDIO HowlGuard 1.2.0 đi kèm app: tự cài khi mở app, dùng trong Live Host; dùng thử 7 ngày tính từ lần đầu gắn plug-in vào rack (license riêng, cùng email tài khoản NAUDIO). Nút TRỢ GIÚP / phím F1: hỏi bằng câu thường, app đọc mixer và chỉ ra chỗ sai. File AFB cũng được thay."
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-v1.0.213/NAUDIO_SMART_MIXING_v1.0.213.zip",
+  "sha256": "EB79E4001B9E383BE78869D1D57954A265815D543AA09ECFA9FAB6D345BC37E5",
+  "size": 242565656,
+  "release_notes": "Sửa lỗi app bị tắt đột ngột khi đóng hoặc khi tự chuyển sang chế độ XR / MR trong lúc X32 / M32 mất kết nối mà Live Host còn giữ routing (lỗi này cũng làm nút CẬP NHẬT đóng app không bình thường). Có plug-in chống hú AI NAUDIO HowlGuard 1.2.0 đi kèm: dùng trong Live Host, dùng thử 7 ngày tính từ lần đầu gắn plug-in vào rack."
 }
