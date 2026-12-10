@@ -1,0 +1,11 @@
+{
+  "product": "NAUDIO_SMART_MIXING_LITE",
+  "channel": "stable",
+  "version": "1.0.230",
+  "build": "QA230",
+  "update_available": true,
+  "download_url": "https://github.com/nguyentronghieunghi-rgb/NAUDIO-AFB-Updates/releases/download/mixing-lite-v1.0.230/NAUDIO_SMART_MIXING_LITE_v1.0.230.zip",
+  "sha256": "1B6A32D56FBEAE5865E499722DE565A9DC11D3CCA5BBDBA865FD84D4E5C4C3A0",
+  "size": 129399327,
+  "release_notes": "Bản Lite đầu tiên cho Behringer XR12 / XR16 và Midas MR12 trên máy cấu hình thấp: đủ các trang điều khiển mixer, AFB, Auto Fader, Auto FX, Dynamic Vocal; không kèm Live Host nên gói nhẹ khoảng một nửa, meter và RTA vẽ nhẹ hơn."
+}
