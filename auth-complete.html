@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NAUDIO AFB - Xác nhận email</title>
+  <title>ND Auto Mixing - Xác nhận email</title>
 
   <style>
     * {
@@ -74,7 +74,7 @@
 
 <body>
   <div class="card">
-    <div class="brand">NAUDIO AFB UNIVERSAL</div>
+    <div class="brand">ND AUTO MIXING</div>
 
     <h1 id="title">ĐANG KIỂM TRA...</h1>
 
@@ -83,7 +83,7 @@
     </p>
 
     <div class="note">
-      Sau khi xác nhận, hãy quay lại ứng dụng NAUDIO AFB để đăng nhập.
+      Sau khi xác nhận, hãy quay lại ứng dụng ND Auto Mixing để đăng nhập.
     </div>
   </div>
 
@@ -117,7 +117,7 @@
       title.className = "error";
 
       message.textContent =
-        "Liên kết xác nhận không hợp lệ hoặc đã hết hạn. Vui lòng quay lại NAUDIO AFB và thực hiện lại.";
+        "Liên kết xác nhận không hợp lệ hoặc đã hết hạn. Vui lòng quay lại ND Auto Mixing và thực hiện lại.";
     }
     else if (accessToken || code || type === "signup") {
       title.textContent = "XÁC NHẬN EMAIL THÀNH CÔNG";
@@ -125,7 +125,7 @@
 
       message.innerHTML =
         "Email của bạn đã được xác nhận.<br>" +
-        "Bạn có thể quay lại NAUDIO AFB và đăng nhập.<br><br>" +
+        "Bạn có thể quay lại ND Auto Mixing và đăng nhập.<br><br>" +
         "Nếu ứng dụng chưa nhận ngay, vui lòng chờ một ít phút rồi thử lại.";
     }
     else {
@@ -133,7 +133,7 @@
       title.className = "success";
 
       message.innerHTML =
-        "Bạn có thể quay lại NAUDIO AFB và thử đăng nhập.<br>" +
+        "Bạn có thể quay lại ND Auto Mixing và thử đăng nhập.<br>" +
         "Nếu vừa xác nhận email, hệ thống có thể cần một ít thời gian để đồng bộ.";
     }
   </script>

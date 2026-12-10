@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>NAUDIO - Cấp quyền truy cập</title>
+  <title>ND Auto Mixing - Cấp quyền truy cập</title>
   <style>
     *{box-sizing:border-box} body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;background:#071014;color:#e7f6f7;font-family:Arial,Helvetica,sans-serif}
     .card{width:100%;max-width:540px;padding:30px 24px;background:#0b171c;border:1px solid #20e0d8;border-radius:16px;box-shadow:0 0 28px rgba(32,224,216,.12)}
@@ -16,11 +16,11 @@
 </head>
 <body>
 <div class="card">
-  <div class="brand">NAUDIO REMOTE</div>
+  <div class="brand">ND AUTO MIXING REMOTE</div>
   <h1>CẤP QUYỀN CHO CHATGPT</h1>
   <div id="status" class="muted">Đang kiểm tra yêu cầu...</div>
   <section id="login" class="hidden">
-    <p>Đăng nhập tài khoản NAUDIO để xác nhận quyền truy cập.</p>
+    <p>Đăng nhập tài khoản ND Auto Mixing để xác nhận quyền truy cập.</p>
     <label>Email</label>
     <input id="email" type="email" autocomplete="username">
     <label>Mật khẩu</label>
@@ -29,7 +29,7 @@
   </section>
   <section id="consent" class="hidden">
     <div class="box">
-      <div><strong id="clientName">ChatGPT</strong> muốn kết nối với NAUDIO Remote.</div>
+      <div><strong id="clientName">ChatGPT</strong> muốn kết nối với ND Auto Mixing Remote.</div>
       <p class="muted" id="redirectInfo"></p>
     </div>
     <div>Quyền được yêu cầu:</div>
@@ -55,7 +55,7 @@ const loginBtn=document.getElementById("loginBtn");
 const approveBtn=document.getElementById("approveBtn");
 const denyBtn=document.getElementById("denyBtn");
 function status(text,kind="muted"){statusEl.textContent=text;statusEl.className=kind}
-function showLogin(){loginEl.classList.remove("hidden");consentEl.classList.add("hidden");status("Vui lòng đăng nhập tài khoản NAUDIO.")}
+function showLogin(){loginEl.classList.remove("hidden");consentEl.classList.add("hidden");status("Vui lòng đăng nhập tài khoản ND Auto Mixing.")}
 function showConsent(){loginEl.classList.add("hidden");consentEl.classList.remove("hidden")}
 function setBusy(value){loginBtn.disabled=value;approveBtn.disabled=value;denyBtn.disabled=value}
 async function loadAuthorization(){
@@ -70,13 +70,13 @@ async function loadAuthorization(){
   document.getElementById("redirectInfo").textContent=data.redirect_uri?"Trả kết quả về: "+data.redirect_uri:"";
   const scopeText=(data.scope||"").trim();
   const list=document.getElementById("scopes"); list.innerHTML="";
-  (scopeText?scopeText.split(/\s+/):["Kết nối tài khoản NAUDIO"]).forEach(s=>{const li=document.createElement("li");li.textContent=s;list.appendChild(li)});
+  (scopeText?scopeText.split(/\s+/):["Kết nối tài khoản ND Auto Mixing"]).forEach(s=>{const li=document.createElement("li");li.textContent=s;list.appendChild(li)});
   showConsent(); status("Kiểm tra thông tin rồi chọn Cho phép hoặc Từ chối.","ok");
 }
 loginBtn.addEventListener("click",async()=>{
   const email=document.getElementById("email").value.trim();
   const password=document.getElementById("password").value;
-  if(!email||!password){status("Nhập email và mật khẩu NAUDIO.","error");return}
+  if(!email||!password){status("Nhập email và mật khẩu ND Auto Mixing.","error");return}
   setBusy(true); status("Đang đăng nhập...");
   const {error}=await client.auth.signInWithPassword({email,password});
   setBusy(false);
